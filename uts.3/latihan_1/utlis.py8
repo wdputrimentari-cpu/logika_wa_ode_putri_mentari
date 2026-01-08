@@ -1,0 +1,13 @@
+def tampilkan_menu():
+    print("=== MENU TOKO ===")
+    print("1. Nasi Goreng  : Rp15000")
+    print("2. Mie Ayam     : Rp12000")
+    print("3. Es Teh       : Rp5000")
+
+
+def hitung_total(harga, jumlah):
+    return harga * jumlah
+
+
+def hitung_kembalian(total, bayar):
+    return bayar - total

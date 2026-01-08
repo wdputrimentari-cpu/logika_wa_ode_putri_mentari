@@ -1,0 +1,32 @@
+from utils import tampilkan_menu, hitung_total, hitung_kembalian
+
+tampilkan_menu()
+
+pilihan = int(input("Pilih menu (1/2/3): "))
+jumlah = int(input("Masukkan jumlah beli: "))
+
+if pilihan == 1:
+    nama = "Nasi Goreng"
+    harga = 15000
+elif pilihan == 2:
+    nama = "Mie Ayam"
+    harga = 12000
+elif pilihan == 3:
+    nama = "Es Teh"
+    harga = 5000
+else:
+    print("Pilihan tidak valid")
+    exit()
+
+total = hitung_total(harga, jumlah)
+print("Total bayar:", total)
+
+bayar = int(input("Masukkan uang bayar: "))
+kembalian = hitung_kembalian(total, bayar)
+
+print("=== STRUK ===")
+print("Menu   :", nama)
+print("Jumlah :", jumlah)
+print("Total  :", total)
+print("Bayar  :", bayar)
+print("Kembali:", kembalian)

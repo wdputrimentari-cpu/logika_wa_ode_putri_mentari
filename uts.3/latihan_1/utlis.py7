@@ -1,0 +1,15 @@
+
+
+def biner_ke_desimal(biner):
+    """
+    Mengubah bilangan biner (string) menjadi bilangan desimal (integer)
+    """
+    desimal = 0
+    panjang = len(biner)
+
+    for i in range(panjang):
+        digit = int(biner[i])
+        pangkat = panjang - i - 1
+        desimal += digit * (2 ** pangkat)
+
+    return desimal

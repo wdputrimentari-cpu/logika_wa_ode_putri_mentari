@@ -1,0 +1,9 @@
+
+
+from utils import biner_ke_desimal
+
+biner = input("Masukkan bilangan biner: ")
+
+desimal = biner_ke_desimal(biner)
+
+print("Bilangan desimal:", desimal)
